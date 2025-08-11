@@ -1,0 +1,1 @@
+A command-line utility to find a given phrase within a supplied file or directory
